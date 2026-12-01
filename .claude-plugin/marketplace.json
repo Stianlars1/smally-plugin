@@ -1,0 +1,20 @@
+{
+  "name": "smally",
+  "owner": {
+    "name": "Stian Larsen",
+    "url": "https://github.com/Stianlars1"
+  },
+  "metadata": {
+    "description": "Image tools for Claude: compression, resizing, cropping, and format conversion via smally.app",
+    "website": "https://smally.app"
+  },
+  "plugins": [
+    {
+      "name": "smally",
+      "source": "./",
+      "description": "Compress, resize, crop, and convert images via the Smally API (MCP server + skill). 500 free operations/month.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

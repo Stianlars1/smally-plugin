@@ -1,0 +1,22 @@
+{
+  "name": "smally",
+  "description": "Compress, resize, crop, and convert images from Claude via the Smally API - MCP tools plus an image-optimization skill. Free tier: 500 operations/month.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Stian Larsen",
+    "url": "https://smally.app"
+  },
+  "homepage": "https://smally.app/developers",
+  "repository": "https://github.com/Stianlars1/smally-plugin",
+  "license": "MIT",
+  "keywords": ["images", "compression", "webp", "avif", "mcp", "image-optimization"],
+  "mcpServers": {
+    "smally": {
+      "command": "npx",
+      "args": ["-y", "@stianlarsen/smally-mcp"],
+      "env": {
+        "SMALLY_API_KEY": "${SMALLY_API_KEY}"
+      }
+    }
+  }
+}

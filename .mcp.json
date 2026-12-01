@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "smally": {
+      "command": "npx",
+      "args": ["-y", "@stianlarsen/smally-mcp"],
+      "env": {
+        "SMALLY_API_KEY": "${SMALLY_API_KEY}"
+      }
+    }
+  }
+}
